@@ -41,6 +41,29 @@
             color: var(--primary);
             border-right: 4px solid var(--primary);
         }
+        /* Dark theme overrides: soft dove-style dark background + subtle texture */
+        body {
+            background-color: #0f1724;
+            color: #e6eef5;
+            background-image:
+                radial-gradient(circle at 20% 10%, rgba(255,255,255,0.02), transparent 20%),
+                radial-gradient(circle at 80% 90%, rgba(255,255,255,0.01), transparent 35%),
+                linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02)),
+                repeating-radial-gradient(circle at 50% 50%, rgba(255,255,255,0.006), rgba(255,255,255,0.006) 1px, transparent 2px);
+            background-blend-mode: overlay, overlay, normal, overlay;
+            background-attachment: fixed;
+        }
+        .bg-white { background-color: #0e1620 !important; }
+        .bg-slate-50 { background-color: #0f1724 !important; }
+        .bg-indigo-50 { background-color: rgba(181,229,70,0.06) !important; }
+        .bg-indigo-200 { background-color: rgba(181,229,70,0.08) !important; }
+        .border-slate-100 { border-color: rgba(255,255,255,0.04) !important; }
+        .border-slate-200 { border-color: rgba(255,255,255,0.03) !important; }
+        .text-slate-900 { color: #e6eef5 !important; }
+        .text-slate-800 { color: #cbd5e1 !important; }
+        .text-slate-600 { color: #9aa7b6 !important; }
+        .hover\:bg-slate-50:hover { background-color: rgba(255,255,255,0.02) !important; }
+        img[alt="Profile Hero"] { border-color: rgba(255,255,255,0.03) !important; }
         /* Override Tailwind indigo/blue utilities to use the primary green */
         .text-indigo-600 { color: var(--primary) !important; }
         .bg-indigo-600 { background-color: var(--primary) !important; }
